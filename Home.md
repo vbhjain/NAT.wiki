@@ -12,32 +12,40 @@ So, the following are the mathematical functionalities it supports :
 
 In fact, NAT is not intended to only for limited use , the aim is to make it more advanced by the collaboration of learning enthusiasts and developers.
   
-NAT provides a set of methods , by which you can solve the Numerical Problem:
-1. Root finder:  
+NAT provides a set of methods , by which you can solve the Numerical Problem: 
+    
+1. Root finder:    
    *Bisection Method   
    *Newton Raphson Method    
    *Secant Method     
    *Regula-falsi Method   
+
 2. Transcendental Eq:   
    *Bisection Method           
    *Newton Raphson Method     
    *Secant Method      
    *Regula-falsi Method       
+
 3. Solve the system of linear Eq:     
    *Gaussian Elimination Method     
    *Gauss Jordan Elimination Method     
    *Matrix Inversion Method    
    *LU decomposition Method   
+
 4. Interpolation:     
    *Cubic Interpolation Method    
+
 5. Integration:     
    *Trapezoidal Method    
    *Simpson's 1/3 Rule    
    *Simpson's 3/8 Rule    
+
 6. Differentiation     
+
 7. Solve ODEs:      
    *Euler's Method     
    *Modified Euler's Method   
    *Runge-kutta Method    
+
 Note:NAT also provides graph plotting facility where it is needed like in root finding and differentiation functionality.
   
